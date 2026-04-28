@@ -18,6 +18,7 @@ build
 # Env files
 .env
 .env.*
+!.env.example
 
 # Local configs
 *.local
@@ -25,10 +26,18 @@ build
 # Cache
 .cache
 coverage
+.vite
+.parcel-cache
 
 # Editor files
 .vscode/*
 !.vscode/extensions.json
 .idea
+
+# OS files
 .DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
 *.sw?
