@@ -1,0 +1,365 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.review-section {
+  /* max-width: 1100px; */
+  /* margin: 40px auto; */
+  /* padding: 0 16px; */
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.review-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* justify-content: center; */
+  gap: 32px;
+  /* margin-bottom: 24px; */
+}
+
+.review-header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #4b2e13;
+  margin: 0;
+  text-align: center;
+}
+
+.mascot-img {
+  width: 70px;
+  height: auto;
+}
+
+.review-filters {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.review-filters button {
+  padding: 8px 24px;
+  border-radius: 12px;
+  border: 2px solid #eee;
+  background: #fff;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #7a4c1e;
+  cursor: pointer;
+  transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+.review-filters button.active,
+.review-filters button:hover {
+  box-shadow: 0 4px 16px #e6cfa6aa;
+  border-color: #e6cfa6;
+  background: #fffbe6;
+}
+
+.customer-reviews-card {
+  /* background: linear-gradient(90deg, #2d1e0f 60%, #e6cfa6 100%); */
+  background: #2d1e0f;
+  color: #fff;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px #0002;
+  padding: 48px 32px 40px 32px;
+  /* margin: 0 auto 40px auto; */
+  /* max-width: 800px; */
+  
+  width:100%;
+  margin: 0 0 40px 0;
+  position: relative;
+}
+
+.customer-reviews-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ffd700;
+  margin-bottom: 4px;
+}
+
+.customer-reviews-sub {
+  font-size: 1.1rem;
+  margin-bottom: 16px;
+  color: #fff;
+}
+
+.customer-reviews-photos {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 10px;
+}
+
+.review-photo {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #fffbe6;
+  box-shadow: 0 2px 8px #0003;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.review-photo:hover {
+  transform: scale(1.08);
+}
+
+.customer-reviews-note {
+  font-size: 0.95rem;
+  color: #ffe;
+  opacity: 0.8;
+}
+
+.review-card {
+  background: #dad5d1;
+  /* background: #fff; */
+  border-radius: 12px;
+  box-shadow: 0 4px 24px #e6cfa6aa;
+  padding: 32px 36px;
+  margin: 0 ;
+  width:100%;
+  /* max-width: 900px; */
+  border-top: 5px solid #a97c50;
+}
+/* Mobile */
+@media (max-width: 576px) {
+  .review-card {
+    padding: 20px;
+  }
+}
+
+.review-card h2 {
+  color: #4b2e13;
+  margin-bottom: 12px;
+  font-size:1.8rem;
+}
+@media (max-width: 576px) {
+  .review-card h2 {
+    font-size: 1.3rem;
+  }
+
+  .review-text {
+    font-size: 0.95rem;
+  }
+}
+
+.review-card:hover {
+  transform: translateY(-8px); /* 👈 moves up */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); /* optional nice shadow */
+}
+
+.review-text {
+  color: #7a4c1e;
+  font-size: 1.1rem;
+  font-style: italic;
+  margin-bottom: 18px;
+}
+
+.review-rating {
+  color: #ffd700;
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+}
+
+.review-rating span {
+  color: #7a4c1e;
+  font-size: 1rem;
+  margin-left: 6px;
+}
+
+.review-author {
+  color: #7a4c1e;
+  font-size: 1rem;
+}
+
+.scroll-container {
+  overflow: hidden;
+  width: 100%;
+}
+
+.scroll-track {
+  display: flex;
+  gap: 20px;
+  width: max-content;
+  animation: scrollLeft 20s linear infinite;
+}
+
+/* animation */
+@keyframes scrollLeft {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+/* MOBILE FIX */
+@media (max-width: 576px) {
+  .customer-reviews-card {
+    padding: 20px;
+    min-width: 260px; /* 👈 prevents squishing */
+  }
+}
+
+/* pause on hover */
+.scroll-container:hover .scroll-track {
+  animation-play-state: paused;
+}
+
+@media (max-width: 576px) {
+  .scroll-track {
+    animation: scrollLeft 35s linear infinite;
+  }
+}
+
+.nav-btn.active {
+  background-color: rgb(216, 149, 14)!important;
+  color: rgb(13, 13, 13);
+}
+
+/* HAMBURGER */
+
+/* HEADER CONTAINER */
+.header-container {
+  width: 100%;
+  padding: 10px 20px;
+}
+
+/* HEADER */
+.review-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+/* NAV BUTTONS */
+.review-filters {
+  display: flex;
+  gap: 16px;
+}
+
+/* BUTTON STYLE */
+.nav-btn {
+  margin-top:10px;
+  padding: 8px 16px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+}
+
+/* LOGO */
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.menu-icon {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+
+  .menu-icon {
+    display: block;
+  }
+
+  .review-filters {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    margin-top: 10px;
+  }
+
+  .review-filters.show-menu {
+    display: flex;
+  }
+
+  .nav-btn {
+    width: 100%;
+    text-align: left;
+  }
+
+  .review-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .whatsapp-icon {
+    align-self: flex-end;
+  }
+}
+
+.hero-content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  padding: 20px;
+} 
+
+/* HERO TEXT */
+.hero-text {
+  font-size: 6rem;
+  font-weight: bold;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  .hero-text {
+    font-size: 4rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .hero-text {
+    font-size: 2.2rem;
+  }
+}
+/* prevent overflow issues */
+.container,
+.container-fluid {
+  overflow-x: hidden;
+}
+
+/* better spacing on small screens */
+@media (max-width: 576px) {
+  .container {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+}
+
+/* HERO HEIGHT */
+.hero-section {
+  min-height: 80vh;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  .hero-section {
+    min-height: 65vh;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .hero-section {
+    min-height: 45vh; /* 👈 perfect mobile height */
+  }
+}
